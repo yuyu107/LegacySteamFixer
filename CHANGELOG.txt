@@ -1,3 +1,6 @@
+0.4.0-test19
+Adaptive tModLoader main DLL patching; versioned originals; verified offline patch/restore round trip for tModLoader 2026.10.3.1. Live Windows/Steam launch pending.
+
 0.4.0-test15
 Game action menus; verified process termination and repair cleanup; passive update badge; modeless live diagnostics; Steam redetection/setup guidance; repeated Zstd status.
 
